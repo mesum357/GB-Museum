@@ -30,8 +30,8 @@ const sections: HistorySection[] = [
         title: "Siachen Glacier",
         description: "",
         images: [
-          { src: "/assets/img/liberation/siachen.png", caption: "Map — Siachen Glacier" },
-          { src: "/assets/img/liberation/glacier.png", caption: "Map depicting location of Siachen Glacier" },
+          { src: "/assets/img/siachin-kargil/1.jpg", caption: "Siachen Glacier View 1" },
+          { src: "/assets/img/siachin-kargil/2.jpg", caption: "Siachen Glacier View 2" },
         ],
       },
       {
@@ -45,8 +45,8 @@ const sections: HistorySection[] = [
         description:
           "Historically, cartographers have always shown Siachen as part of Pakistan. Likewise, the movement of mountaineers/expeditions in the area was also regulated by Pakistan till 1980s. Between 1974–1981, 16 major expeditions explored Siachen by taking permits from the Pakistani Government. Out of these, 11 were from Japan, 3 were from Austria and one each from Britain and US thereby, further validating Pakistan's claim over Siachen Region. India accidentally recovered international maps of the area from a German expedition, depicting Siachen as part of Pakistan. Accession of Aksai Chin to China and fear of loss of land, suddenly brought Siachen in the focus of Indian policy makers.",
         images: [
-          { src: "/assets/img/liberation/atlas.png", caption: "Atlas 1960 showing Siachen as part of Pakistan" },
-          { src: "/assets/img/liberation/kangari.png", caption: "1981 — Indian Expedition on Teram Kangri" },
+          { src: "/assets/img/siachin-kargil/3.jpg", caption: "Oropolitics and Cartography 1" },
+          { src: "/assets/img/siachin-kargil/4.jpg", caption: "Oropolitics and Cartography 2" },
         ],
       },
       {
@@ -60,9 +60,9 @@ const sections: HistorySection[] = [
         description:
           "After confirmation of Indian incursions, Pakistan sent protest notes to India on 21 and 29 August 1983. However, Indian Army, blatantly violated international norms and cunningly intruded into Pakistani Territory for occupation of passes leading to Siachen Glacier in April 1984. In order to check Indian intrusion, Pakistan Army occupied a defensive position along Sia La, Bilafond La, Chulling La and Gyong La. Thereafter, operations in Siachen remained limited to exchange of fire between two armies. During this period, sub tactical operations by Young officers and soldiers of Pakistan Army remained noteworthy.",
         images: [
-          { src: "/assets/img/liberation/important.png", caption: "Important Passes in Siachen and Indian Aggression" },
-          { src: "/assets/img/liberation/rana.png", caption: "Rana Post (Enemy) in clouds — Bilafond La" },
-          { src: "/assets/img/liberation/post.png", caption: "Own Post in Gyong La overlooking Enemy Area" },
+          { src: "/assets/img/siachin-kargil/5.jpg", caption: "Indian Aggression 1984 — View 1" },
+          { src: "/assets/img/siachin-kargil/5.1.jpg", caption: "Indian Aggression 1984 — View 2" },
+          { src: "/assets/img/siachin-kargil/5.2.jpg", caption: "Indian Aggression 1984 — View 3" },
         ],
       },
     ],
@@ -95,9 +95,9 @@ const sections: HistorySection[] = [
         title: "Snow Warriors",
         description: "",
         images: [
-          { src: "/assets/img/liberation/img1.png", caption: "Soldiers moving to forward post" },
-          { src: "/assets/img/liberation/img2.png", caption: "Soldiers crossing a crevasse" },
-          { src: "/assets/img/liberation/img3.png", caption: "Pakistani snow warrior at Siachen" },
+          { src: "/assets/img/siachin-kargil/5.1.jpg", caption: "Terrain Challenge — View 1" },
+          { src: "/assets/img/siachin-kargil/6.jpg", caption: "Terrain Challenge — View 2" },
+          { src: "/assets/img/siachin-kargil/7.1.jpg", caption: "Terrain Challenge — View 3" },
         ],
       },
     ],
@@ -113,18 +113,18 @@ const sections: HistorySection[] = [
         title: "Gyari Recovery Operation",
         description: "",
         images: [
-          { src: "/assets/img/liberation/monument.png", caption: "Gyari Monument" },
-          { src: "/assets/img/liberation/operaion.png", caption: "Recovery operation at Gyari Site" },
-          { src: "/assets/img/liberation/img4.png", caption: "\"We will dig out each and every one of our lost soldier, even if we have to dig up the whole mountain\" — Army Chief Gen Ashfaq Pervaiz Kayani" },
+          { src: "/assets/img/siachin-kargil/8.jpg", caption: "Gyari Disaster — View 1" },
+          { src: "/assets/img/siachin-kargil/8.2.jpg", caption: "Gyari Disaster — View 2" },
+          { src: "/assets/img/siachin-kargil/8.3.jpg", caption: "Gyari Disaster — View 3" },
         ],
       },
       {
         title: "Challenges at Siachen",
         description: "",
         images: [
-          { src: "/assets/img/liberation/9.1.png", caption: "Sling operation" },
-          { src: "/assets/img/liberation/9.2.png", caption: "Frost Bite case" },
-          { src: "/assets/img/liberation/9.3.png", caption: "Igloo accommodation" },
+          { src: "/assets/img/siachin-kargil/9.1.jpg", caption: "Challenges at Siachen — View 1" },
+          { src: "/assets/img/siachin-kargil/9.2.jpg", caption: "Challenges at Siachen — View 2" },
+          { src: "/assets/img/siachin-kargil/9.3.jpg", caption: "Challenges at Siachen — View 3" },
         ],
       },
       {
@@ -146,7 +146,7 @@ const sections: HistorySection[] = [
         title: "Kargil Conflict",
         description: "",
         images: [
-          { src: "/assets/img/liberation/objectives.png", caption: "Kargil Conflict Overview" },
+          { src: "/assets/img/kargil-conflict/1.jpg", caption: "Kargil Conflict Overview" },
         ],
       },
       {
@@ -154,8 +154,8 @@ const sections: HistorySection[] = [
         description:
           "The operation was conducted in Mashko, Daras and Batalic Sectors/Valleys with primary focus remaining on interdiction of Srinagar–Leh Highway, NH-1.",
         images: [
-          { src: "/assets/img/liberation/area.png", caption: "Area of Operation" },
-          { src: "/assets/img/liberation/CONFLICT.png", caption: "Conflict Map" },
+          { src: "/assets/img/kargil-conflict/1.1.jpg", caption: "Area of Operation 1" },
+          { src: "/assets/img/kargil-conflict/3.jpg", caption: "Area of Operation 2" },
         ],
       },
       {
@@ -169,8 +169,8 @@ const sections: HistorySection[] = [
         description:
           "The operation commenced in extreme winters in December 1998 and was concluded in July 1999 at ceasefire.",
         images: [
-          { src: "/assets/img/liberation/nh.png", caption: "From Left: Captain Kashif Khalil SJ, Major Asad TBt, Captain Karnal Sher Khan NH" },
-          { src: "/assets/img/liberation/indian-aircraft.png", caption: "Destroyed Indian Aircraft during Kargil War" },
+          { src: "/assets/img/kargil-conflict/4.jpg", caption: "Conduct of Operation 1" },
+          { src: "/assets/img/kargil-conflict/4.1.jpg", caption: "Conduct of Operation 2" },
         ],
       },
       {
@@ -178,15 +178,15 @@ const sections: HistorySection[] = [
         description:
           "The operation was executed with extreme brilliance and is a classic example of surprise and deception, where the Indian Army and their intelligence agencies remained totally unaware of the presence of Pakistani Forces throughout the conduct of the operation for entire five months, till May 1999. The operation is a testimony to the bravery, courage and audacity of valiant sons of Northern Light Infantry Regiment of Pakistan Army (having troops from Gilgit Baltistan and Kashmir) including Captain Karnal Sher Khan NH, Havildar Lalak Jan NH and many other unsung heroes who endorsed new chapters of valour, grit and supreme sacrifice in the history of Pakistan by achieving feats of glory and laying down their lives for defence of their motherland.",
         images: [
-          { src: "/assets/img/liberation/khashif.png", caption: "Kashif Post — Tiger Hill" },
-          { src: "/assets/img/liberation/qadir-op.png", caption: "Qadir OP" },
+          { src: "/assets/img/kargil-conflict/4.2.jpg", caption: "Kashif Post — Tiger Hill 1" },
+          { src: "/assets/img/kargil-conflict/4.3.jpg", caption: "Kashif Post — Tiger Hill 2" },
         ],
       },
       {
         title: "Qadir OP — Shahadat Place of Havildar Lalak Jan, NH",
         description: "",
         images: [
-          { src: "/assets/img/liberation/state.png", caption: "Qadir OP — Shahadat place of Havildar Lalak Jan NH" },
+          { src: "/assets/img/kargil-conflict/4.4.jpg", caption: "Qadir OP — Shahadat place of Havildar Lalak Jan NH" },
         ],
       },
       {
@@ -194,7 +194,7 @@ const sections: HistorySection[] = [
         description:
           "The operation concluded at draw down of forces as a result of political settlement / international pressures, with Pakistan Army still holding substantial area of operational significance along the LOC, out of the captured territory.",
         images: [
-          { src: "/assets/img/liberation/prime.png", caption: "Prime Minister of Pakistan visiting forward area" },
+          { src: "/assets/img/kargil-conflict/4.5.jpg", caption: "End State / Prime Minister visiting forward area" },
         ],
       },
     ],

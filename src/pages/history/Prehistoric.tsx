@@ -25,19 +25,19 @@ const sections: HistorySection[] = [
         title: "Chilas Dadam Das",
         description:
           "The earliest signs of human presence in this mountainous region is seen in the ancient petroglyphs carved into rocky outcrops and boulders, suggesting a nomadic existence dating back 9000 BC. These carvings of animal and hunting scenes are found in District Diamer at Chilas, Dadam Das, Thor North and other sites in the region.",
-        images: ["/assets/img/Prehistoric/chilasdas.png"],
+        images: ["/assets/img/Ancient/1.jpg"],
       },
       {
         title: "Bharal, the Himalayan Blue Sheep. Chilas, Diamer",
         description:
           "In the Late Stone Age, after the retreat of the large glaciers blocking the Indus valley between Nanga Parbat and Shatial, a more humid climate covered the region with dense vegetation. This attracted wild animals into this region, followed by hunters.",
-        images: ["/assets/img/Prehistoric/bluesheep.png"],
+        images: ["/assets/img/Ancient/2.jpg"],
       },
       {
         title: "A Herd of Blue Sheep, Dadam Das, Diamer",
         description:
           "During the Middle Stone Age, game animals like ibexes, markhor, blue sheep and red deer were abundant. The carvings of animals with a belt-like division over their middle is characteristic of images found in South-Eastern Turkey at Gobekli Tepe, dating back to the 10th millennium BC.",
-        images: ["/assets/img/Prehistoric/Bluesheep2.png"],
+        images: ["/assets/img/Ancient/3.jpg"],
       },
 
       {
@@ -45,7 +45,7 @@ const sections: HistorySection[] = [
           "Rock Carvings Depicting Hunting Scene of Late Stone Age, Thor North, Diamer",
         description:
           'Around 4000 BC, animals were carved in a stylised "bi-triangular style". Such images have been found in District Diamer in at least fifty sites along the banks of the River Indus. Similar images have been found in Central Asia in the painted ceramics of Susa dating to the 4th millennium BC.',
-        images: ["/assets/img/Prehistoric/rockcraving.png"],
+        images: ["/assets/img/Ancient/5.jpg", "/assets/img/Ancient/5.1.jpg"],
       },
     ],
   },
@@ -57,12 +57,12 @@ const sections: HistorySection[] = [
       {
         title: "Map of Rock Carving Sites along River Indus",
         description: "",
-        images: ["/assets/img/Prehistoric/indusrock.png"],
+        images: ["/assets/img/Ancient/6.1.jpg"],
       },
       {
         title: "Map of Heritage Sites in Gilgit Baltistan",
         description: "",
-        images: ["/assets/img/Prehistoric/rockcraving2.png"],
+        images: ["/assets/img/Ancient/6.2.jpg"],
       },
     ],
   },
@@ -73,15 +73,15 @@ const sections: HistorySection[] = [
         title: "The Bronze Age",
         description:
           "At this point in the region's history, we see metal work in the shape of vessels and weapons, similar to what was being produced in Central Asia at this time. The Bronze Age saw metallurgy as an important new development in human civilization.",
-        images: ["/assets/img/Prehistoric/bronze1.png"],
+        images: ["/assets/img/Ancient/7.jpg"],
       },
       {
         title: "Megalithic Graves and Okunev Masks",
         description:
           "From analysis of a peat (partially carbonized vegetable tissue formed by partial decomposition of various plants in water) sequence in Yasin, Northwest of Gilgit, it is evident that since the 2nd millennium BC, animals were domesticated and bred in the pasture lands. This indicates the existence of a large sedentary population in this mountain valley. During this period, pastoral agricultural economies spread across the Karakorum, bringing new cultures to the region indicated by burials in megalithic circles similar to those in the Southern Altai (Siberia) now known as East Kazakhstan.",
         images: [
-          "/assets/img/Prehistoric/bronzegrave.png",
-          "/assets/img/Prehistoric/bronzegrave2.png",
+          "/assets/img/Ancient/8.1.jpg",
+          "/assets/img/Ancient/8.2.jpg",
         ],
       },
       {
@@ -100,8 +100,8 @@ const sections: HistorySection[] = [
         description:
           'More than seventy images of "Giant" figures with extended arms are found in GB. Most are depicted in life-size at spots high above the Indus. Details of the face are not depicted, however, hairs are depicted with snake-like wavy lines. Such depictions can also be related to the Naga-cult (Serpent worship is amongst the oldest and most widespread forms of religious practices during those times) of Kashmir. Giant images are found also along the Upper Indus from Darel Valley up to Ba Das and also in Ladakh.',
         images: [
-          "/assets/img/Prehistoric/bronzedeo.png",
-          "/assets/img/Prehistoric/bronzedeo2.png",
+          "/assets/img/Ancient/10.1.jpg",
+          "/assets/img/Ancient/10.2.jpg",
         ],
       },
       {
@@ -122,7 +122,7 @@ const sections: HistorySection[] = [
         title: "The Early Iron Age",
         description:
           'Around 160 BC, a group of people referred to as the Pamir Saka traveled from Central Asia and the Siberian Altai to North-West India. Achaemenid (ancient Persian) inscriptions distinguish two Saka tribes living in the Central Asian steppes to the North of Amu-Darja (Oxus) and Syr-Darja two rivers in Afghanistan: the Saka Orthokorybantioi, whose typical head dress was the pointed cap, and the Saka Amyrgioi. A third, easternmost group of Pamir Saka coming from the Ili Basin, now Western Uygur Autonomous Region of Xinjiang, China, and South-Eastern Kazakhstan could have travelled to Bactria and then into North-Western India. Northern nomads carved animals in a distinct manner referred to as the Eurasian Style. Similar images have been found in Minargah Diamer.',
-        images: ["/assets/img/Prehistoric/earlyironage.png"],
+        images: ["/assets/img/Ancient/12.jpg"],
       },
       {
         title:
@@ -130,8 +130,8 @@ const sections: HistorySection[] = [
         description:
           'In the art of the early Asiatic Saka, animals are depicted with their legs ending in ring-shaped paws. These are prototypes from the Pamir and represent heraldic symbols of the different tribes. Carvings in at least four distinctive styles attributed to the different Saka Tribes that are found in sites in Diamer (GB) and Kandia (Khyber Pakhtunkhwa). The Upper Indus Region can be classified as an "additional province of animal art" introduced by an influx of a new ethnic element, the Saka, or Scythians.',
         images: [
-          "/assets/img/Prehistoric/ironhourse.png",
-          "/assets/img/Prehistoric/ironhourse2.png",
+          "/assets/img/Ancient/13.jpg",
+          "/assets/img/Ancient/13.1.jpg",
         ],
       },
     ],
@@ -143,7 +143,7 @@ const sections: HistorySection[] = [
         title: "Late Iron Age",
         description:
           "The Achaemenid Empire of King Cyrus II (559–529 BC) stretched beyond the borders of Persia to the Indus. During the reign of Darius I (522–486 BC), the Eastern Provinces, Gandhara and Hindus (Sindh), were ruled by Achaemenids. Warriors, emissaries and traders arrived in the region and left their carvings on the rocks in Diamer. After the annexation of the Eastern Province, Gadara (now known as Gandhara) by the Achaemenid Empire, the control of the important pass across Babusar, leading to one of the main accesses to Central Asia, was secured for a short phase. The stylistic influence in the rock art is obvious from images of animals and Persian warriors.",
-        images: ["/assets/img/Prehistoric/lateironage.png"],
+        images: ["/assets/img/Ancient/14.jpg"],
       },
       {
         title: "Gandhara",
@@ -161,7 +161,7 @@ const sections: HistorySection[] = [
         title: "Late Iron Age",
         description:
           "The Great Kushana Kingdom in North-West Pakistan commenced in the first decades of the 1st century AD till its collapse after 270 AD. From this point onwards, inscriptions feature significantly in the region. Even though the inscriptions carved on rocks comprised mainly names they provide information about the religious and political situation during the 1st millennium AD. More than 5000 inscriptions with nearly a dozen different scripts have been documented. Kharoshthi, with more than 300 inscriptions, represents the earlier Buddhist Period. They mark the entry of a new religion into the region. Around 80% of the later inscriptions are written in Brahmi, the second Indian script of the 3rd–8th century AD, with its later versions Sharada and Proto-Sharada, used in the late Buddhist period. More than 700 Sogdian, Bactrian, Parthian, and Middle Persian inscriptions testify the presence of Central Asian Traders mainly originating from Samarkand. Additionally Chinese and Tibetan inscriptions, the latter representing the Tibetan dominance especially in Baltistan during the 8th century AD, and one even in Hebrew found at Gichi, highlight the region's ethnic and religious diversity. Fire-altars symbolize the presence of the Zoroastrian Religion, introduced during the Kushana Period.",
-        images: ["/assets/img/Prehistoric/ghandara2.png"],
+        images: ["/assets/img/Ancient/16.1.jpg"],
       },
     ],
   },

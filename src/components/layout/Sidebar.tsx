@@ -25,7 +25,7 @@ const Sidebar = ({ collapsed, onToggle }: SidebarProps) => {
 
   const historyItems = [
     { title: "Ancient History", url: "/history/prehistoric", icon: Landmark },
-    { title: "Medieval History", url: "/history/modern-history", icon: BookOpen },
+    { title: "Medieval History", url: "/history/medieval", icon: BookOpen },
     { title: "Modern History", url: "/history/modern", icon: Building2 },
     { title: "GB Liberation War", url: "/history/liberation-war", icon: Sword },
     { title: "Siachen–Kargil Conflict", url: "/history/siachen-kargil", icon: MountainSnow },
