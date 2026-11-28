@@ -142,9 +142,9 @@ const Home = () => {
   return (
     <div>
       <Hero
-        title="Welcome to GB Museum & Library"
+        title="GB History, Culture and Heritage Portal"
         subtitle="Preserving the Rich Heritage and Culture of Gilgit-Baltistan"
-        image="/assets/img/gbmuseum.jpeg"
+        image="/assets/img/culture/baltit2.jpg"
       />
 
       {/* Introduction Section */}
@@ -854,22 +854,22 @@ const Home = () => {
             viewport={{ once: true }}
             className="text-center mb-12"
           >
-            <h2 className="text-primary">Museum Tour</h2>
+            <h2 className="text-primary">Heritage Tour</h2>
             <p className="text-muted-foreground mt-2">
-              Explore the galleries and exhibitions of GB Museum
+              Explore the galleries and exhibitions of the portal
             </p>
           </motion.div>
 
           <Gallery items={[
             {
               src: "/assets/img/museum-tour/IMG_0067.JPG",
-              alt: "GB Museum Entrance",
-              caption: "Main entrance of the GB Museum"
+              alt: "Portal Entrance",
+              caption: "Main entrance of the heritage complex"
             },
             {
               src: "/assets/img/museum-tour/IMG_0066.JPG",
-              alt: "GB Museum and Library Complex",
-              caption: "GB Museum and Library Complex - A gift from FCNA to people of GB"
+              alt: "Heritage Complex",
+              caption: "Heritage complex - A gift from FCNA to people of GB"
             },
             {
               src: "/assets/img/museum-tour/IMG_E0048.JPG",
@@ -944,7 +944,7 @@ const Home = () => {
                 <div className="flex-1 space-y-4">
                   <h2 className="text-primary">Our Mission</h2>
                   <p className="text-lg leading-relaxed">
-                    The GB Museum serves as a guardian of Gilgit-Baltistan's extraordinary cultural heritage.
+                    The GB History, Culture and Heritage Portal serves as a guardian of Gilgit-Baltistan's extraordinary cultural heritage.
                     We are dedicated to preserving, documenting, and showcasing the rich history, traditions,
                     and stories of our people for current and future generations.
                   </p>

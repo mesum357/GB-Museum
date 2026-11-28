@@ -167,7 +167,7 @@ const Library = () => {
   return (
     <div className="min-h-screen bg-background">
       <Hero
-        title="Museum Library"
+        title="Heritage Library"
         subtitle="Explore our collection of books on history, culture, and heritage"
         image="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1920"
       />

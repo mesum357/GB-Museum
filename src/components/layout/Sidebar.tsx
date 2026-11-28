@@ -64,7 +64,7 @@ const Sidebar = ({ collapsed, onToggle }: SidebarProps) => {
           >
             <img
               src={logo}
-              alt="GB Museum Logo"
+              alt="GB History, Culture and Heritage Portal"
               className="h-10 w-auto object-contain"
             />
           </motion.div>
@@ -77,7 +77,7 @@ const Sidebar = ({ collapsed, onToggle }: SidebarProps) => {
           >
             <img
               src={logo}
-              alt="GB Museum Logo"
+              alt="GB History, Culture and Heritage Portal"
               className="h-8 w-auto object-contain"
             />
           </motion.div>

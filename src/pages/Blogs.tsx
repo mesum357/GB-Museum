@@ -254,7 +254,7 @@ const Blogs = () => {
   return (
     <div className="min-h-screen bg-background">
       <Hero
-        title="Museum Blogs"
+        title="Heritage Blogs"
         subtitle="Stories, insights, and discoveries from our community"
         image="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1920"
       />

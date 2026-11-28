@@ -10,7 +10,7 @@ const Footer = () => {
           {/* Logo and Description */}
           <div className="col-span-1 md:col-span-1 flex flex-col space-y-4">
             <Link to="/" className="flex items-center gap-2">
-              <img src={logo} alt="GB Museum" className="h-12 w-auto object-contain" />
+              <img src={logo} alt="GB History, Culture and Heritage Portal" className="h-12 w-auto object-contain" />
             </Link>
             <p className="text-sm text-sidebar-foreground/70 leading-relaxed">
               Preserving and showcasing the rich history, culture, and heritage of Gilgit-Baltistan.
@@ -62,7 +62,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-sidebar-border mt-10 pt-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-sidebar-foreground/60">
-          <p>&copy; {new Date().getFullYear()} GB Museum. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} GB History, Culture and Heritage Portal. All rights reserved.</p>
           <p>
             Developed by{" "}
             <a 
